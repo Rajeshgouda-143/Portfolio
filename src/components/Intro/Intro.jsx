@@ -38,9 +38,16 @@ const Intro = () => {
         </Link>
         {/* social icons */}
         <div className="i-icons">
-          <img src={Github} alt="" />
-          <img src={LinkedIn} alt="" />
-          <img src={Instagram} alt="" />
+          <a href="https://github.com/Rajeshgouda-143/" target="_blank" rel="noopener noreferrer">
+                <img src={Github} alt="" />
+          </a>
+          <a href="https://www.linkedin.com/in/rajesh-kumar-gouda-055385375/" target="_blank" rel="noopener noreferrer">
+                <img src={LinkedIn} alt="" />
+          </a>
+          <a href="https://www.instagram.com/i_am___rajesh__07/" target="_blank" rel="noopener noreferrer">
+                <img src={Instagram} alt="" />
+          </a>
+          
         </div>
       </div>
       {/* right image side */}
